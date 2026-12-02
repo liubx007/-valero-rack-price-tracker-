@@ -7,72 +7,72 @@
     {
       "product": "E10",
       "terminal": "Montreal",
-      "price": 119.6
+      "price": 119.5
     },
     {
       "product": "E10",
       "terminal": "Quebec",
-      "price": 119.6
+      "price": 119.5
     },
     {
       "product": "E10",
       "terminal": "Sept-Iles",
-      "price": 130.4
+      "price": 130.3
     },
     {
       "product": "E10",
       "terminal": "Toronto",
-      "price": 113.5
+      "price": 113.4
     },
     {
       "product": "E10",
       "terminal": "Hamilton",
-      "price": 113.5
+      "price": 113.4
     },
     {
       "product": "E10",
       "terminal": "Nanticoke",
-      "price": 113.0
+      "price": 112.9
     },
     {
       "product": "E10",
       "terminal": "London",
-      "price": 112.5
+      "price": 112.4
     },
     {
       "product": "E10",
       "terminal": "Sarnia",
-      "price": 112.0
+      "price": 111.9
     },
     {
       "product": "E10",
       "terminal": "Ottawa",
-      "price": 111.0
+      "price": 110.9
     },
     {
       "product": "E10",
       "terminal": "Maitland",
-      "price": 111.0
+      "price": 110.9
     },
     {
       "product": "E10",
       "terminal": "Belleville",
-      "price": 113.1
+      "price": 113.0
     },
     {
       "product": "E10",
       "terminal": "Halifax",
-      "price": 110.2
+      "price": 110.1
     },
     {
       "product": "E10",
       "terminal": "Sydney",
-      "price": 112.7
+      "price": 112.6
     },
     {
       "product": "E10",
       "terminal": "Saint John",
-      "price": 114.7
+      "price": 113.3
     },
     {
       "product": "E10",
@@ -80,7 +80,7 @@
       "price": 112.4
     }
   ],
-  "collected_at": "2026-12-01T23:02:33+00:00",
+  "collected_at": "2026-12-02T18:08:27+00:00",
   "source_url": "https://valeroapps.valero.com/public/rpt_Terminal_Rack_Prices.pdf",
-  "source_sha256": "79224a948a849a481a379a8938af871ee47254c7f9a0b5ccb96d6f1b78b13c32"
+  "source_sha256": "d1adf536c063a5b4adf37d124436756e9301690a9daa09cefa134bd549cfcf27"
 }
