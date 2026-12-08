@@ -24,8 +24,8 @@
   "hst_max": 19.28,
   "pump_price_min": 154.0,
   "pump_price_max": 157.0,
-  "collected_at": "2026-12-04T10:13:17+00:00",
+  "collected_at": "2026-12-08T19:45:12+00:00",
   "landing_url": "https://nserbt.ca/nseb/mandates/gasoline-diesel-pricing/gasoline-diesel-prices-zone-map",
-  "source_url": "https://nserbt.ca/sites/default/files/Weekly%20Petroleum%20Pricing%20Example%20Dec%204-26.pdf",
-  "source_sha256": "5638ddd8be15d3242c7e03c7cc261c7b75a16904c0400e5e00bde45263bdaa00"
+  "source_url": "https://nserbt.ca/sites/default/files/Weekly%20Petroleum%20Pricing%20Example%20Dec%208-26.pdf",
+  "source_sha256": "999014d2aec3365313189b1d87a22e691903f4a6c218058025b28c4d49abff08"
 }
