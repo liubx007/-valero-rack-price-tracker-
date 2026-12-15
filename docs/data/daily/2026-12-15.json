@@ -80,7 +80,7 @@
       "price": 106.1
     }
   ],
-  "collected_at": "2026-12-14T23:21:57+00:00",
+  "collected_at": "2026-12-15T16:59:42+00:00",
   "source_url": "https://valeroapps.valero.com/public/rpt_Terminal_Rack_Prices.pdf",
-  "source_sha256": "71211997c548371f08106a8ec7f03afac574d90fbb0200ab384a8284aa30bac0"
+  "source_sha256": "1466114c862f061f06a4af2c3bab246de76f6fc9d7da05f60f2a9a913325bcac"
 }
