@@ -62,17 +62,17 @@
     {
       "product": "E10",
       "terminal": "Halifax",
-      "price": 106.5
+      "price": 106.4
     },
     {
       "product": "E10",
       "terminal": "Sydney",
-      "price": 109.0
+      "price": 108.9
     },
     {
       "product": "E10",
       "terminal": "Saint John",
-      "price": 110.5
+      "price": 110.1
     },
     {
       "product": "E10",
@@ -80,7 +80,7 @@
       "price": 109.0
     }
   ],
-  "collected_at": "2026-12-17T00:52:49+00:00",
+  "collected_at": "2026-12-17T14:35:02+00:00",
   "source_url": "https://valeroapps.valero.com/public/rpt_Terminal_Rack_Prices.pdf",
-  "source_sha256": "7795cdb3261e698fe07c8a442adbc58cfad040071475cd03cabb758e6276db5d"
+  "source_sha256": "14cc4adae4f3f11b3203e12c2dc0e8aea1a9fcb92eff6222962edf186901b671"
 }
