@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-24",
+  "effective_time": "12:00:00 AM",
+  "unit": "CAD cents/litre before tax",
+  "product": "E10",
+  "prices": [
+    {
+      "product": "E10",
+      "terminal": "Montreal",
+      "price": 118.3
+    },
+    {
+      "product": "E10",
+      "terminal": "Quebec",
+      "price": 118.3
+    },
+    {
+      "product": "E10",
+      "terminal": "Sept-Iles",
+      "price": 130.2
+    },
+    {
+      "product": "E10",
+      "terminal": "Toronto",
+      "price": 111.2
+    },
+    {
+      "product": "E10",
+      "terminal": "Hamilton",
+      "price": 111.2
+    },
+    {
+      "product": "E10",
+      "terminal": "Nanticoke",
+      "price": 110.7
+    },
+    {
+      "product": "E10",
+      "terminal": "London",
+      "price": 110.2
+    },
+    {
+      "product": "E10",
+      "terminal": "Sarnia",
+      "price": 109.7
+    },
+    {
+      "product": "E10",
+      "terminal": "Ottawa",
+      "price": 108.7
+    },
+    {
+      "product": "E10",
+      "terminal": "Maitland",
+      "price": 108.7
+    },
+    {
+      "product": "E10",
+      "terminal": "Belleville",
+      "price": 110.8
+    },
+    {
+      "product": "E10",
+      "terminal": "Halifax",
+      "price": 107.7
+    },
+    {
+      "product": "E10",
+      "terminal": "Sydney",
+      "price": 110.1
+    },
+    {
+      "product": "E10",
+      "terminal": "Saint John",
+      "price": 112.1
+    },
+    {
+      "product": "E10",
+      "terminal": "Corner Brook",
+      "price": 110.6
+    }
+  ],
+  "collected_at": "2026-12-24T01:48:21+00:00",
+  "source_url": "https://valeroapps.valero.com/public/rpt_Terminal_Rack_Prices.pdf",
+  "source_sha256": "ddb58ae7774ed260895de539876fdacba0409cedf0a4dcf6310c076a46b490d0"
+}
