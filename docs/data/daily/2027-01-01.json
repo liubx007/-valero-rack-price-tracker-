@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "effective_time": "12:00:00 AM",
+  "effective_time": "10:00:00 AM",
   "unit": "CAD cents/litre before tax",
   "product": "E10",
   "prices": [
@@ -62,17 +62,17 @@
     {
       "product": "E10",
       "terminal": "Halifax",
-      "price": 111.5
+      "price": 110.8
     },
     {
       "product": "E10",
       "terminal": "Sydney",
-      "price": 113.9
+      "price": 112.5
     },
     {
       "product": "E10",
       "terminal": "Saint John",
-      "price": 115.9
+      "price": 113.1
     },
     {
       "product": "E10",
@@ -80,7 +80,7 @@
       "price": 114.4
     }
   ],
-  "collected_at": "2026-12-31T23:26:57+00:00",
+  "collected_at": "2027-01-01T20:48:11+00:00",
   "source_url": "https://valeroapps.valero.com/public/rpt_Terminal_Rack_Prices.pdf",
-  "source_sha256": "9f79ef11c0d9820bd706c242eba44ddc098e9b9e1e703c64f8197eb9a714cbaa"
+  "source_sha256": "47cd8243818f1a2ea36ac46f738bb19d5688a23145bba9da93a7b31dfc85adbf"
 }
